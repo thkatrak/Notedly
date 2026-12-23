@@ -117,3 +117,5 @@ Notes are saved under the `notedly-notes-v1` key in browser `localStorage`. Clea
 ├── package.json
 └── vite.config.js
 ```
+
+**Developer: thkatrak**

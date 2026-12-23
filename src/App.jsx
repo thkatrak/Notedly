@@ -252,11 +252,14 @@ function App() {
         </div>
 
         <div className="sidebar-footer">
-          <button onClick={exportNotes}>Export</button>
-          <label>
-            Import
-            <input type="file" accept=".json,application/json" onChange={importNotes} />
-          </label>
+          <div className="sidebar-actions">
+            <button onClick={exportNotes}>Export</button>
+            <label>
+              Import
+              <input type="file" accept=".json,application/json" onChange={importNotes} />
+            </label>
+          </div>
+          <p>Developer: thkatrak</p>
         </div>
       </aside>
 

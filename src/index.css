@@ -163,16 +163,19 @@ button {
 }
 
 .sidebar-footer {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
   margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid #eff0f2;
 }
 
-.sidebar-footer button,
-.sidebar-footer label {
+.sidebar-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.sidebar-actions button,
+.sidebar-actions label {
   height: 36px;
   display: grid;
   place-items: center;
@@ -185,8 +188,15 @@ button {
   cursor: pointer;
 }
 
-.sidebar-footer input {
+.sidebar-actions input {
   display: none;
+}
+
+.sidebar-footer p {
+  margin: 9px 0 0;
+  color: #aaaab0;
+  font-size: 11px;
+  text-align: center;
 }
 
 .main-content {
